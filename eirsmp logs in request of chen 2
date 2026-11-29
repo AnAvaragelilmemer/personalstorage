@@ -1,0 +1,744 @@
+// Log file: 2026-11-27-1.log.gz
+
+[00:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[00:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[00:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[00:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[00:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[00:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[01:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[01:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[01:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[01:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[01:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[01:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[02:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[02:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[02:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[02:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[02:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[02:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[03:03:34] [User Authenticator #116/INFO]: UUID of player soge is d692b710-1ec0-3377-9b9f-e8f4ca4de20d
+[03:03:35] [Server thread/INFO]: System chat: soge joined the game
+[03:03:35] [Server thread/INFO]: soge[/**.**.**.**:55159] logged in with entity id 1005456 at ([redacted])
+[03:03:43] [Server thread/INFO]: soge issued server command: [redacted]
+[03:06:10] [Server thread/INFO]: soge lost connection: Disconnected
+[03:06:10] [Server thread/INFO]: [voicechat] Disconnecting client soge
+[03:06:10] [Server thread/INFO]: System chat: soge left the game
+[03:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[03:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[03:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[03:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[03:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[03:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[04:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[04:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[04:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[04:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[04:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[04:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[05:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[05:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[05:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[05:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[05:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[05:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[06:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[06:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[06:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[06:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[06:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[06:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[07:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[07:09:01] [NetherNet Built-in Signaling-4-4/INFO]: [Geyser-Spigot] Player connected with username chenstumph (2225)
+[07:09:01] [localSession-7-4/INFO]: [Geyser-Spigot] chenstumph (logged in as: chenstumph) has connected to the Java server
+[07:09:02] [Server thread/INFO]: [floodgate] Floodgate player logged in as .chenstumph joined (UUID: 00000000-0000-0000-0009-01f532ff7162)
+[07:09:02] [Server thread/INFO]: System chat: .chenstumph joined the game
+[07:09:02] [Server thread/INFO]: .chenstumph[/**.**.**.**:0] logged in with entity id 1029677 at ([redacted])
+[07:09:12] [Server thread/INFO]: .chenstumph issued server command: [redacted]
+[07:09:34] [Server thread/INFO]: .chenstumph issued server command: [redacted]
+[07:13:36] [NetherNet Built-in Signaling-4-4/ERROR]: [tel.schich.libdatachannel.LibDataChannel] rtc::impl::SctpTransport::trySendMessage@689: SCTP sending failed, errno=104
+[07:13:36] [NetherNet Built-in Signaling-4-4/ERROR]: [tel.schich.libdatachannel.LibDataChannel] {anonymous}::wrap@320: Sending failed, errno=104
+[07:13:36] [NetherNet Built-in Signaling-4-4/INFO]: [Geyser-Spigot] chenstumph has disconnected from the Java server because of §rBedrock client disconnected
+[07:13:36] [Geyser Spigot connection thread-6-1/INFO]: [floodgate] Floodgate player logged in as .chenstumph disconnected
+[07:13:36] [Server thread/INFO]: .chenstumph lost connection: Disconnected
+[07:13:36] [Server thread/INFO]: [voicechat] Disconnecting client .chenstumph
+[07:13:36] [Server thread/INFO]: System chat: .chenstumph left the game
+[07:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[07:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[07:30:32] [NetherNet Built-in Signaling-4-1/INFO]: [Geyser-Spigot] Player connected with username chenstumph (2225)
+[07:30:32] [localSession-7-1/INFO]: [Geyser-Spigot] chenstumph (logged in as: chenstumph) has connected to the Java server
+[07:30:33] [Server thread/INFO]: [floodgate] Floodgate player logged in as .chenstumph joined (UUID: 00000000-0000-0000-0009-01f532ff7162)
+[07:30:33] [Server thread/INFO]: System chat: .chenstumph joined the game
+[07:30:33] [Server thread/INFO]: .chenstumph[/**.**.**.**:0] logged in with entity id 1032499 at ([redacted])
+[07:30:45] [Server thread/INFO]: .chenstumph issued server command: [redacted]
+[07:34:06] [Geyser Spigot connection thread-6-2/INFO]: [floodgate] Floodgate player logged in as .chenstumph disconnected
+[07:34:06] [NetherNet Built-in Signaling-4-1/INFO]: [Geyser-Spigot] chenstumph has disconnected from the Java server because of §rBedrock client disconnected
+[07:34:06] [Server thread/INFO]: .chenstumph lost connection: Disconnected
+[07:34:06] [Server thread/INFO]: [voicechat] Disconnecting client .chenstumph
+[07:34:06] [Server thread/INFO]: System chat: .chenstumph left the game
+[07:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[07:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[07:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[08:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[08:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[08:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[08:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[08:44:49] [NetherNet Built-in Signaling-4-2/INFO]: [Geyser-Spigot] Player connected with username Fuyukii23 (2225)
+[08:44:49] [localSession-7-2/INFO]: [Geyser-Spigot] Fuyukii23 (logged in as: Fuyukii23) has connected to the Java server
+[08:44:50] [Server thread/INFO]: [floodgate] Floodgate player logged in as .Fuyukii23 joined (UUID: 00000000-0000-0000-0009-01f63c99c32e)
+[08:44:50] [Server thread/INFO]: System chat: .Fuyukii23 joined the game
+[08:44:50] [Server thread/INFO]: .Fuyukii23[/**.**.**.**:0] logged in with entity id 1040175 at ([minecraft:overworld]593.5, -39.0, -2176.5)
+[08:45:09] [NetherNet Built-in Signaling-4-3/INFO]: [Geyser-Spigot] Player connected with username Izumi1862 (2225)
+[08:45:09] [localSession-7-3/INFO]: [Geyser-Spigot] Izumi1862 (logged in as: Izumi1862) has connected to the Java server
+[08:45:09] [Server thread/INFO]: [floodgate] Floodgate player logged in as .Izumi1862 joined (UUID: 00000000-0000-0000-0009-01f26421fcaa)
+[08:45:09] [Server thread/INFO]: System chat: .Izumi1862 joined the game
+[08:45:09] [Server thread/INFO]: .Izumi1862[/**.**.**.**:0] logged in with entity id 1040389 at ([minecraft:overworld]591.5, 110.0, -2253.5)
+[08:46:41] [Geyser Spigot connection thread-6-4/INFO]: [floodgate] Floodgate player logged in as .Izumi1862 disconnected
+[08:46:41] [NetherNet Built-in Signaling-4-3/INFO]: [Geyser-Spigot] Izumi1862 has disconnected from the Java server because of §rBedrock client disconnected
+[08:46:41] [Server thread/INFO]: .Izumi1862 lost connection: Disconnected
+[08:46:41] [Server thread/INFO]: [voicechat] Disconnecting client .Izumi1862
+[08:46:41] [Server thread/INFO]: System chat: .Izumi1862 left the game
+[08:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[08:47:34] [NetherNet Built-in Signaling-4-4/INFO]: [Geyser-Spigot] Player connected with username Izumi1862 (2225)
+[08:47:34] [localSession-7-4/INFO]: [Geyser-Spigot] Izumi1862 (logged in as: Izumi1862) has connected to the Java server
+[08:47:35] [Server thread/INFO]: [floodgate] Floodgate player logged in as .Izumi1862 joined (UUID: 00000000-0000-0000-0009-01f26421fcaa)
+[08:47:35] [Server thread/INFO]: System chat: .Izumi1862 joined the game
+[08:47:35] [Server thread/INFO]: .Izumi1862[/**.**.**.**:0] logged in with entity id 1040841 at ([minecraft:overworld]591.5, 110.0, -2253.5)
+[08:49:38] [Server thread/INFO]: .Izumi1862 issued server command:[redacted]
+[08:49:50] [localSession-7-2/INFO]: [Geyser-Spigot] Fuyukii23 has disconnected from the Java server because of §r§cLogin timed out after 300 seconds.
+[08:49:50] [Geyser Spigot connection thread-6-3/INFO]: [floodgate] Floodgate player logged in as .Fuyukii23 disconnected
+[08:49:50] [Server thread/INFO]: .Fuyukii23 lost connection: Login timed out after 300 seconds.
+[08:49:50] [Server thread/INFO]: [voicechat] Disconnecting client .Fuyukii23
+[08:49:50] [Server thread/INFO]: System chat: .Fuyukii23 left the game
+[08:50:25] [Server thread/INFO]: .Izumi1862 issued server command:[redacted]
+[08:50:28] [NetherNet Built-in Signaling-4-1/INFO]: [Geyser-Spigot] Player connected with username Fuyukii23 (2225)
+[08:50:28] [localSession-7-1/INFO]: [Geyser-Spigot] Fuyukii23 (logged in as: Fuyukii23) has connected to the Java server
+[08:50:29] [Server thread/INFO]: [floodgate] Floodgate player logged in as .Fuyukii23 joined (UUID: 00000000-0000-0000-0009-01f63c99c32e)
+[08:50:29] [Server thread/INFO]: System chat: .Fuyukii23 joined the game
+[08:50:29] [Server thread/INFO]: .Fuyukii23[/**.**.**.**:0] logged in with entity id 1041455 at ([minecraft:overworld]594.5, -38.25, -2178.5)
+[08:51:44] [Geyser Spigot connection thread-6-1/INFO]: [floodgate] Floodgate player logged in as .Izumi1862 disconnected
+[08:51:44] [NetherNet Built-in Signaling-4-4/INFO]: [Geyser-Spigot] Izumi1862 has disconnected from the Java server because of §rBedrock client disconnected
+[08:51:44] [Server thread/INFO]: .Izumi1862 lost connection: Disconnected
+[08:51:44] [Server thread/INFO]: [voicechat] Disconnecting client .Izumi1862
+[08:51:44] [Server thread/INFO]: System chat: .Izumi1862 left the game
+[08:52:11] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] :rose: > Whos izumi?
+[08:52:30] [NetherNet Built-in Signaling-4-2/INFO]: [Geyser-Spigot] Player connected with username Izumi1862 (2225)
+[08:52:30] [localSession-7-2/INFO]: [Geyser-Spigot] Izumi1862 (logged in as: Izumi1862) has connected to the Java server
+[08:52:30] [Server thread/INFO]: [floodgate] Floodgate player logged in as .Izumi1862 joined (UUID: 00000000-0000-0000-0009-01f26421fcaa)
+[08:52:30] [Server thread/INFO]: System chat: .Izumi1862 joined the game
+[08:52:30] [Server thread/INFO]: .Izumi1862[/**.**.**.**:0] logged in with entity id 1041878 at ([redacted])
+[08:52:56] [Server thread/INFO]: .Fuyukii23 issued server command: [redacted]
+[08:52:57] [Server thread/INFO]: .Izumi1862 issued server command: [redacted]
+[08:53:38] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] 🩹 (replying to :rose:) > @˚₊·͟͟͟͞͞➳𝓥𝓪𝓵𝓮𝓻𝓲𝓮ღ
+[08:53:43] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] 🩹 > She pokes me everyday
+[08:53:46] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] 🩹 > & she bullies me
+[08:53:47] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > ohhh ok
+[08:53:51] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > ih my god
+[08:54:03] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] ˚₊·͟͟͟͞͞➳𝓥𝓪𝓵𝓮𝓻𝓲𝓮ღ > Ayyy
+[08:54:08] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] ˚₊·͟͟͟͞͞➳𝓥𝓪𝓵𝓮𝓻𝓲𝓮ღ > Mb-
+[08:56:07] [Geyser Spigot connection thread-6-3/INFO]: [floodgate] Floodgate player logged in as .Izumi1862 disconnected
+[08:56:07] [NetherNet Built-in Signaling-4-2/INFO]: [Geyser-Spigot] Izumi1862 has disconnected from the Java server because of §rBedrock client disconnected
+[08:56:07] [Server thread/INFO]: .Izumi1862 lost connection: Disconnected
+[08:56:07] [Server thread/INFO]: [voicechat] Disconnecting client .Izumi1862
+[08:56:07] [Server thread/INFO]: System chat: .Izumi1862 left the game
+[08:56:19] [NetherNet Built-in Signaling-4-3/INFO]: [Geyser-Spigot] Player connected with username chenstumph (2225)
+[08:56:19] [localSession-7-3/INFO]: [Geyser-Spigot] chenstumph (logged in as: chenstumph) has connected to the Java server
+[08:56:20] [Server thread/INFO]: [floodgate] Floodgate player logged in as .chenstumph joined (UUID: 00000000-0000-0000-0009-01f532ff7162)
+[08:56:20] [Server thread/INFO]: System chat: .chenstumph joined the game
+[08:56:20] [Server thread/INFO]: .chenstumph[/**.**.**.**:0] logged in with entity id 1042858 at ([redacted])
+[08:56:32] [Server thread/INFO]: .chenstumph issued server command: [redacted]
+[08:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[08:57:16] [Async Chat Thread - #323/INFO]: [Not Secure] <.Fuyukii23> i misclicked
+[08:57:36] [Geyser Spigot connection thread-6-2/INFO]: [floodgate] Floodgate player logged in as .Fuyukii23 disconnected
+[08:57:36] [NetherNet Built-in Signaling-4-1/INFO]: [Geyser-Spigot] Fuyukii23 has disconnected from the Java server because of §rBedrock client disconnected
+[08:57:36] [Server thread/INFO]: .Fuyukii23 lost connection: Disconnected
+[08:57:36] [Server thread/INFO]: [voicechat] Disconnecting client .Fuyukii23
+[08:57:36] [Server thread/INFO]: System chat: .Fuyukii23 left the game
+[08:57:50] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Reo > dam
+[08:59:39] [Async Chat Thread - #325/INFO]: [Not Secure] <.chenstumph> omg my wifi is so ass god help me
+[09:00:17] [NetherNet Built-in Signaling-4-3/ERROR]: [tel.schich.libdatachannel.LibDataChannel] rtc::impl::SctpTransport::trySendMessage@689: SCTP sending failed, errno=104
+[09:00:17] [NetherNet Built-in Signaling-4-3/ERROR]: [tel.schich.libdatachannel.LibDataChannel] {anonymous}::wrap@320: Sending failed, errno=104
+[09:00:17] [NetherNet Built-in Signaling-4-3/INFO]: [Geyser-Spigot] chenstumph has disconnected from the Java server because of §rBedrock client disconnected
+[09:00:17] [Geyser Spigot connection thread-6-4/INFO]: [floodgate] Floodgate player logged in as .chenstumph disconnected
+[09:00:17] [Server thread/INFO]: .chenstumph lost connection: Disconnected
+[09:00:17] [Server thread/INFO]: [voicechat] Disconnecting client .chenstumph
+[09:00:17] [Server thread/INFO]: System chat: .chenstumph left the game
+[09:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[09:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[09:25:22] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Res217 > why would a wifi have an ass
+[09:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[09:27:56] [NetherNet Built-in Signaling-4-4/INFO]: [Geyser-Spigot] Player connected with username chenstumph (2225)
+[09:27:56] [localSession-7-4/INFO]: [Geyser-Spigot] chenstumph (logged in as: chenstumph) has connected to the Java server
+[09:27:57] [Server thread/INFO]: [floodgate] Floodgate player logged in as .chenstumph joined (UUID: 00000000-0000-0000-0009-01f532ff7162)
+[09:27:57] [Server thread/INFO]: System chat: .chenstumph joined the game
+[09:27:57] [Server thread/INFO]: .chenstumph[/**.**.**.**:0] logged in with entity id 1046590 at ([redacted])
+[09:28:08] [Server thread/INFO]: .chenstumph issued server command: [redacted]
+[09:28:32] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] :rose: (replying to Res217) > Developed
+[09:28:44] [NetherNet Built-in Signaling-4-4/INFO]: [Geyser-Spigot] chenstumph has disconnected from the Java server because of §rBedrock client timed out
+[09:28:44] [Geyser Spigot connection thread-6-1/INFO]: [floodgate] Floodgate player logged in as .chenstumph disconnected
+[09:28:44] [Server thread/INFO]: .chenstumph lost connection: Disconnected
+[09:28:44] [Server thread/INFO]: [voicechat] Disconnecting client .chenstumph
+[09:28:44] [Server thread/INFO]: System chat: .chenstumph left the game
+[09:28:48] [NetherNet Built-in Signaling-4-1/INFO]: [Geyser-Spigot] Player connected with username chenstumph (2225)
+[09:28:48] [localSession-7-1/INFO]: [Geyser-Spigot] chenstumph (logged in as: chenstumph) has connected to the Java server
+[09:28:49] [Server thread/INFO]: [floodgate] Floodgate player logged in as .chenstumph joined (UUID: 00000000-0000-0000-0009-01f532ff7162)
+[09:28:49] [Server thread/INFO]: System chat: .chenstumph joined the game
+[09:28:49] [Server thread/INFO]: .chenstumph[/**.**.**.**:0] logged in with entity id 1047011 at ([redacted])
+[09:28:59] [Server thread/INFO]: .chenstumph issued server command: [redacted]
+[09:31:04] [NetherNet Built-in Signaling-4-1/INFO]: [Geyser-Spigot] chenstumph has disconnected from the Java server because of §rBedrock client disconnected
+[09:31:04] [Geyser Spigot connection thread-6-2/INFO]: [floodgate] Floodgate player logged in as .chenstumph disconnected
+[09:31:04] [Server thread/INFO]: .chenstumph lost connection: Disconnected
+[09:31:04] [Server thread/INFO]: [voicechat] Disconnecting client .chenstumph
+[09:31:04] [Server thread/INFO]: System chat: .chenstumph left the game
+[09:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[09:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[09:46:56] [User Authenticator #117/INFO]: UUID of player KA1IIIII is 09dbcc78-feaf-360f-94e0-c71bf40c9e7a
+[09:47:18] [Server thread/INFO]: System chat: KA1IIIII joined the game
+[09:47:18] [Server thread/INFO]: KA1IIIII[/**.**.**.**:25534] logged in with entity id 1049283 at ([minecraft:overworld]-430.8448651519332, 65.84375002384186, 125.79526013552875)
+[09:48:06] [Server thread/WARN]: KA1IIIII was kicked for floating too long!
+[09:48:06] [Server thread/INFO]: KA1IIIII lost connection: Flying is not enabled on this server
+[09:48:06] [Server thread/INFO]: [voicechat] Disconnecting client KA1IIIII
+[09:48:06] [Server thread/INFO]: System chat: KA1IIIII left the game
+[09:48:11] [User Authenticator #118/INFO]: UUID of player KA1IIIII is 09dbcc78-feaf-360f-94e0-c71bf40c9e7a
+[09:48:12] [Server thread/INFO]: System chat: KA1IIIII joined the game
+[09:48:12] [Server thread/INFO]: KA1IIIII[/**.**.**.**:57637] logged in with entity id 1049563 at ([minecraft:overworld]-430.8448651519332, 65.84375002384186, 125.79526013552875)
+[09:48:17] [Server thread/WARN]: KA1IIIII was kicked for floating too long!
+[09:48:17] [Server thread/INFO]: KA1IIIII lost connection: Flying is not enabled on this server
+[09:48:17] [Server thread/INFO]: [voicechat] Disconnecting client KA1IIIII
+[09:48:17] [Server thread/INFO]: System chat: KA1IIIII left the game
+[09:48:20] [User Authenticator #119/INFO]: UUID of player KA1IIIII is 09dbcc78-feaf-360f-94e0-c71bf40c9e7a
+[09:48:21] [Server thread/INFO]: System chat: KA1IIIII joined the game
+[09:48:21] [Server thread/INFO]: KA1IIIII[/**.**.**.**:52892] logged in with entity id 1049725 at ([redacted])
+[09:48:25] [Server thread/INFO]: KA1IIIII issued server command: [redacted]
+[09:48:32] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > put that poor dude in the bedrock prison
+[09:48:39] [Async Chat Thread - #327/INFO]: [Not Secure] <KA1IIIII> no
+[09:49:58] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Res217 > I agree
+[09:50:03] [Async Chat Thread - #329/INFO]: [Not Secure] <KA1IIIII> NAH
+[09:50:04] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Res217 > put the nigga on the pajeet prison
+[09:50:07] [Async Chat Thread - #329/INFO]: [Not Secure] <KA1IIIII> da villager died
+[09:50:13] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Res217 > deserved
+[09:50:18] [Async Chat Thread - #329/INFO]: [Not Secure] <KA1IIIII> nvm
+[09:52:18] [Async Chat Thread - #331/INFO]: [Not Secure] <KA1IIIII> ass
+[09:52:20] [Async Chat Thread - #331/INFO]: [Not Secure] <KA1IIIII> wifi
+[09:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[09:59:49] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > stop copying me
+[09:59:56] [Server thread/INFO]: KA1IIIII lost connection: Timed out
+[09:59:56] [Server thread/INFO]: [voicechat] Disconnecting client KA1IIIII
+[09:59:56] [Server thread/INFO]: System chat: KA1IIIII left the game
+[10:00:03] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > ragebaited
+[10:02:17] [User Authenticator #120/INFO]: UUID of player KA1IIIII is 09dbcc78-feaf-360f-94e0-c71bf40c9e7a
+[10:02:19] [Server thread/INFO]: System chat: KA1IIIII joined the game
+[10:02:19] [Server thread/INFO]: KA1IIIII[/**.**.**.**:60293] logged in with entity id 1053536 at ([redacted])
+[10:02:35] [Server thread/INFO]: KA1IIIII issued server command: [redacted]
+[10:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[10:10:24] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Res217 > ass
+[10:10:27] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Res217 > dick
+[10:10:29] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Res217 > pussy
+[10:10:36] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Res217 > anus
+[10:10:37] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Res217 > penis
+[10:10:38] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Res217 > vagina
+[10:10:43] [Async Chat Thread - #333/INFO]: [Not Secure] <KA1IIIII> HELL NAH MUMMIES
+[10:12:21] [Async Chat Thread - #335/INFO]: [Not Secure] <KA1IIIII> the vilalgers wont restocckk
+[10:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[10:18:21] [NetherNet Built-in Signaling-4-2/INFO]: [Geyser-Spigot] Player connected with username Izumi1862 (2225)
+[10:18:21] [localSession-7-2/INFO]: [Geyser-Spigot] Izumi1862 (logged in as: Izumi1862) has connected to the Java server
+[10:18:22] [Server thread/INFO]: [floodgate] Floodgate player logged in as .Izumi1862 joined (UUID: 00000000-0000-0000-0009-01f26421fcaa)
+[10:18:22] [Server thread/INFO]: System chat: .Izumi1862 joined the game
+[10:18:22] [Server thread/INFO]: .Izumi1862[/**.**.**.**:0] logged in with entity id 1058942 at ([minecraft:overworld]621.2350700214577, -39.35, -2176.5)
+[10:18:40] [Server thread/INFO]: .Izumi1862 issued server command: [redacted]
+[10:20:41] [NetherNet Built-in Signaling-4-2/INFO]: [Geyser-Spigot] Izumi1862 has disconnected from the Java server because of §rBedrock client disconnected
+[10:20:41] [Geyser Spigot connection thread-6-3/INFO]: [floodgate] Floodgate player logged in as .Izumi1862 disconnected
+[10:20:41] [Server thread/INFO]: .Izumi1862 lost connection: Disconnected
+[10:20:41] [Server thread/INFO]: [voicechat] Disconnecting client .Izumi1862
+[10:20:41] [Server thread/INFO]: System chat: .Izumi1862 left the game
+[10:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[10:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[10:36:57] [Async Chat Thread - #337/INFO]: [Not Secure] <KA1IIIII> bruh
+[10:37:01] [Server thread/INFO]: KA1IIIII lost connection: Disconnected
+[10:37:01] [Server thread/INFO]: [voicechat] Disconnecting client KA1IIIII
+[10:37:02] [Server thread/INFO]: System chat: KA1IIIII left the game
+[10:37:10] [User Authenticator #121/INFO]: UUID of player KA1IIIII is 09dbcc78-feaf-360f-94e0-c71bf40c9e7a
+[10:37:17] [Server thread/INFO]: System chat: KA1IIIII joined the game
+[10:37:17] [Server thread/INFO]: KA1IIIII[/**.**.**.**:19931] logged in with entity id 1063221 at ([minecraft:overworld]405.8037804491497, 87.0, -1843.9542996925902)
+[10:37:48] [Server thread/INFO]: KA1IIIII issued server command: [redacted]
+[10:44:48] [Server thread/INFO]: System chat: KA1IIIII fell from a high place
+[10:45:29] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > welp
+[10:45:39] [Async Chat Thread - #339/INFO]: [Not Secure] <KA1IIIII> nah i js dont got ffood
+[10:46:06] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > amound of times u have died
+[10:46:07] [User Authenticator #122/INFO]: UUID of player Ifocus is 8706a0d9-17b8-3a4e-8937-f24f7bd5c765
+[10:46:07] [Server thread/INFO]: System chat: Ifocus joined the game
+[10:46:07] [Server thread/INFO]: Ifocus[/**.**.**.**:62088] logged in with entity id 1065584 at ([minecraft:overworld]1086.4331263198583, 104.0, -1363.5886610952775)
+[10:46:08] [Server thread/INFO]: [voicechat] Received secret request of Ifocus (20)
+[10:46:08] [Server thread/INFO]: [voicechat] Sent secret to Ifocus
+[10:46:12] [Server thread/INFO]: Ifocus issued server command: [redacted]
+[10:46:23] [Async Chat Thread - #339/INFO]: [Not Secure] <KA1IIIII> jst one today
+[10:46:39] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > killed by vex
+[10:46:40] [Async Chat Thread - #339/INFO]: [Not Secure] <KA1IIIII> no one sleep ps
+[10:46:43] [Async Chat Thread - #339/INFO]: [Not Secure] <KA1IIIII> pls
+[10:46:45] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > fell
+[10:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[10:46:48] [Async Chat Thread - #339/INFO]: [Not Secure] <Ifocus> Im feeling tired
+[10:46:49] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > killed
+[10:47:04] [Async Chat Thread - #339/INFO]: [Not Secure] <KA1IIIII> yo
+[10:47:24] [Async Chat Thread - #339/INFO]: [Not Secure] <KA1IIIII> why tf does the villagers aint restocking
+[10:47:34] [Async Chat Thread - #339/INFO]: [Not Secure] <Ifocus> They restock in the afternoon
+[10:47:42] [Async Chat Thread - #339/INFO]: [Not Secure] <KA1IIIII> men ive been here all day
+[10:48:16] [Async Chat Thread - #339/INFO]: [Not Secure] <Ifocus> are they properly synced to the workstation
+[10:48:21] [Async Chat Thread - #339/INFO]: [Not Secure] <KA1IIIII> oh
+[10:48:24] [Async Chat Thread - #339/INFO]: [Not Secure] <KA1IIIII> bruh
+[10:48:28] [Async Chat Thread - #339/INFO]: [Not Secure] <Ifocus> ?
+[10:48:33] [Async Chat Thread - #339/INFO]: [Not Secure] <KA1IIIII> waiot
+[10:48:36] [Async Chat Thread - #339/INFO]: [Not Secure] <KA1IIIII> wait*
+[10:48:48] [Async Chat Thread - #340/INFO]: [Not Secure] <Ifocus> stuck on my bridge
+[10:48:52] [Async Chat Thread - #340/INFO]: [Not Secure] <Ifocus> creepers on both end
+[10:49:15] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > they need the bed
+[10:49:19] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > and workstation
+[10:49:23] [Async Chat Thread - #340/INFO]: [Not Secure] <KA1IIIII> damn
+[10:49:24] [Async Chat Thread - #340/INFO]: [Not Secure] <Ifocus> They dont need beds if its java behaviour
+[10:49:38] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > and 24 mins
+[10:50:11] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls (replying to EIRsmp) > both getting ready to blow up the bridge
+[10:52:38] [Async Chat Thread - #341/INFO]: [Not Secure] <KA1IIIII> aight both got workstatons
+[10:52:43] [Async Chat Thread - #341/INFO]: [Not Secure] <KA1IIIII> both got beds
+[10:52:52] [Async Chat Thread - #341/INFO]: [Not Secure] <KA1IIIII> how the hell
+[10:53:37] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > man is learning slowly and slowly
+[10:53:46] [Async Chat Thread - #341/INFO]: [Not Secure] <KA1IIIII> dude
+[10:53:49] [Async Chat Thread - #341/INFO]: [Not Secure] <KA1IIIII> bro he escaped
+[10:53:54] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > rip
+[10:56:32] [Async Chat Thread - #343/INFO]: [Not Secure] <KA1IIIII> FNALLY
+[10:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[10:59:06] [Async Chat Thread - #345/INFO]: [Not Secure] <KA1IIIII> time to repair it
+[11:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[11:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[11:18:01] [Server thread/INFO]: System chat: KA1IIIII experienced kinetic energy
+[11:18:11] [Async Chat Thread - #347/INFO]: [Not Secure] <KA1IIIII> tf is kinetc energy
+[11:18:19] [Async Chat Thread - #347/INFO]: [Not Secure] <Ifocus> An IQ too high?
+[11:18:24] [Async Chat Thread - #347/INFO]: [Not Secure] <Ifocus> Oh wait hes 13
+[11:18:27] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] 🩹 > HI VICLEE
+[11:18:33] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > son
+[11:19:24] [Async Chat Thread - #347/INFO]: [Not Secure] <KA1IIIII> why does the age matter
+[11:19:36] [Async Chat Thread - #347/INFO]: [Not Secure] <Ifocus> Because this is one of the earliest concept you learn in physisc
+[11:19:53] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > truedat
+[11:19:55] [Async Chat Thread - #347/INFO]: [Not Secure] <KA1IIIII> ik what kenetic energy is
+[11:19:59] [Async Chat Thread - #348/INFO]: [Not Secure] <KA1IIIII> how did i die to it
+[11:20:01] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > ??
+[11:20:03] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Reo > ancient chinese wisdom
+[11:20:06] [Async Chat Thread - #348/INFO]: [Not Secure] <Ifocus> Typically from elytras
+[11:20:07] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > you literally just said what is kinetic energy
+[11:20:08] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] 🩹 > Me when i lie about my age
+[11:20:14] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > bro tryna hide it
+[11:20:15] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > son
+[11:20:18] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > DUDE LMAO
+[11:20:23] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] 🩹 > hes tryna ignore it
+[11:20:30] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > earlier he was asking chrigga to be his slave and i brung up about it and he was like
+[11:20:34] [Async Chat Thread - #348/INFO]: [Not Secure] <KA1IIIII> nahh
+[11:20:36] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > whaaaat i never said that!
+[11:20:41] [Async Chat Thread - #348/INFO]: [Not Secure] <KA1IIIII> never said that
+[11:20:43] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Reo > brung up
+[11:20:50] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > brung up
+[11:20:56] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > wait is it wrong
+[11:21:01] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Reo > brought up
+[11:21:10] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > ouuuuu:cry::cry::cry::cry::cry:
+[11:21:11] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > omg
+[11:21:13] [Async Chat Thread - #347/INFO]: [Not Secure] <Ifocus> Gotta go mining for ores again after someone exploded all my items
+[11:21:20] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > kai did it
+[11:21:36] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Reo > We must kill kai
+[11:21:43] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > agreed
+[11:21:45] [Async Chat Thread - #347/INFO]: [Not Secure] <KA1IIIII> wow
+[11:22:01] [Async Chat Thread - #347/INFO]: [Not Secure] <KA1IIIII> genuinely executing me for no reason
+[11:25:14] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] 🩹 > Ban kai
+[11:25:25] [Async Chat Thread - #349/INFO]: [Not Secure] <Ifocus> Why is there 3 zombie villagers in 1 cave
+[11:25:30] [Async Chat Thread - #350/INFO]: [Not Secure] <Ifocus> all at the same spot
+[11:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[11:27:09] [Server thread/INFO]: KA1IIIII lost connection: Disconnected
+[11:27:09] [Server thread/INFO]: [voicechat] Disconnecting client KA1IIIII
+[11:27:10] [Server thread/INFO]: System chat: KA1IIIII left the game
+[11:28:54] [Server thread/INFO]: Ifocus lost connection: Disconnected
+[11:28:54] [Server thread/INFO]: [voicechat] Disconnecting client Ifocus
+[11:28:54] [Server thread/INFO]: System chat: Ifocus left the game
+[11:31:09] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Novayygee zoognosis (replying to EIRsmp) > Lucky
+[11:34:03] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] viclee > I meant baby zombies
+[11:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[11:42:13] [NetherNet Built-in Signaling-4-3/INFO]: [Geyser-Spigot] Player connected with username chenstumph (2225)
+[11:42:13] [localSession-7-3/INFO]: [Geyser-Spigot] chenstumph (logged in as: chenstumph) has connected to the Java server
+[11:42:14] [Server thread/INFO]: [floodgate] Floodgate player logged in as .chenstumph joined (UUID: 00000000-0000-0000-0009-01f532ff7162)
+[11:42:14] [Server thread/INFO]: System chat: .chenstumph joined the game
+[11:42:14] [Server thread/INFO]: .chenstumph[/**.**.**.**:0] logged in with entity id 1089728 at ([minecraft:overworld]471.25446, 119.0, -1688.8961)
+[11:42:24] [Server thread/INFO]: .chenstumph issued server command: [redacted]
+[11:42:51] [Geyser Spigot connection thread-6-4/INFO]: [floodgate] Floodgate player logged in as .chenstumph disconnected
+[11:42:51] [NetherNet Built-in Signaling-4-3/INFO]: [Geyser-Spigot] chenstumph has disconnected from the Java server because of §rBedrock client disconnected
+[11:42:51] [Server thread/INFO]: .chenstumph lost connection: Disconnected
+[11:42:51] [Server thread/INFO]: [voicechat] Disconnecting client .chenstumph
+[11:42:51] [Server thread/INFO]: System chat: .chenstumph left the game
+[11:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[11:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[12:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[12:11:09] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Novayygee zoognosis (replying to viclee) > :Canny:
+[12:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[12:26:24] [User Authenticator #123/INFO]: UUID of player loisse is 4754e1e2-e1ee-3332-8c68-f7eb87bbd120
+[12:26:26] [Server thread/INFO]: System chat: loisse joined the game
+[12:26:26] [Server thread/INFO]: loisse[/**.**.**.**:52716] logged in with entity id 1094325 at ([minecraft:overworld]490.35126196944896, 119.5625, -1702.330080512588)
+[12:26:36] [Server thread/INFO]: loisse issued server command: [redacted]
+[12:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[12:27:24] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > Goat
+[12:27:42] [Async Chat Thread - #351/INFO]: [Not Secure] <loisse> who placed these berries beside the sheep fence
+[12:28:00] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls (replying to EIRsmp) > Werent there sweet berry farm
+[12:29:15] [Server thread/INFO]: loisse lost connection: Disconnected
+[12:29:15] [Server thread/INFO]: [voicechat] Disconnecting client loisse
+[12:29:15] [Server thread/INFO]: System chat: loisse left the game
+[12:30:23] [User Authenticator #124/INFO]: UUID of player KA1IIIII is 09dbcc78-feaf-360f-94e0-c71bf40c9e7a
+[12:30:25] [Server thread/INFO]: System chat: KA1IIIII joined the game
+[12:30:25] [Server thread/INFO]: KA1IIIII[/**.**.**.**:12817] logged in with entity id 1095296 at ([minecraft:overworld]376.30000001192093, 93.0, -1862.2123374894684)
+[12:30:41] [Server thread/INFO]: KA1IIIII issued server command: [redacted]
+[12:30:48] [Server thread/INFO]: KA1IIIII issued server command: [redacted]
+[12:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[12:40:38] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen (replying to Aikios balls) > there already is
+[12:40:44] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > which is beside the horse barn
+[12:40:55] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > i don’t know who placed berries next to the sheep fence
+[12:42:25] [Server thread/INFO]: System chat: KA1IIIII has completed the challenge [Hot Tourist Destinations]
+[12:42:32] [Async Chat Thread - #353/INFO]: [Not Secure] <KA1IIIII> eazy
+[12:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[12:50:15] [User Authenticator #125/INFO]: UUID of player loisse is 4754e1e2-e1ee-3332-8c68-f7eb87bbd120
+[12:50:16] [Server thread/INFO]: System chat: loisse joined the game
+[12:50:16] [Server thread/INFO]: loisse[/**.**.**.**:30359] logged in with entity id 1101410 at ([minecraft:overworld]503.05345829305907, 121.0, -1709.9669712115553)
+[12:50:23] [Server thread/INFO]: loisse issued server command: [redacted]
+[12:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[12:57:20] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls (replying to chen) > oh
+[12:57:25] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > just move that
+[12:57:28] [Async Chat Thread - #355/INFO]: [Not Secure] <KA1IIIII> bro zephyr is loss
+[12:57:30] [Async Chat Thread - #355/INFO]: [Not Secure] <loisse> i removed it
+[12:57:41] [Async Chat Thread - #355/INFO]: [Not Secure] <loisse> i wonder who placed it
+[12:57:42] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > noice
+[12:57:53] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > u should make a dedicated beryy farm
+[12:58:06] [Async Chat Thread - #355/INFO]: [Not Secure] <loisse> ill try when i get home
+[12:58:11] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > bet
+[12:58:16] [Async Chat Thread - #355/INFO]: [Not Secure] <loisse> i didnt make the berry farm we have, ain did lmaooo
+[12:58:17] [Async Chat Thread - #356/INFO]: [Not Secure] <KA1IIIII> why get a berry farm?
+[12:58:21] [Async Chat Thread - #356/INFO]: [Not Secure] <loisse> why not
+[12:58:23] [Server thread/INFO]: loisse lost connection: Disconnected
+[12:58:23] [Server thread/INFO]: [voicechat] Disconnecting client loisse
+[12:58:23] [Server thread/INFO]: System chat: loisse left the game
+[12:58:26] [Async Chat Thread - #356/INFO]: [Not Secure] <KA1IIIII> 1 hunger
+[12:58:30] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > its fun
+[12:58:35] [Async Chat Thread - #355/INFO]: [Not Secure] <KA1IIIII> bro?
+[12:58:39] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > ye
+[12:58:47] [Async Chat Thread - #355/INFO]: [Not Secure] <KA1IIIII> bru
+[12:58:53] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > gotta have varieties
+[12:58:57] [Async Chat Thread - #355/INFO]: [Not Secure] <KA1IIIII> verity?
+[12:59:07] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > hey its me verity
+[12:59:11] [Async Chat Thread - #355/INFO]: [Not Secure] <KA1IIIII> I HATE ZOMBIES
+[12:59:16] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > frfr
+[12:59:22] [Async Chat Thread - #355/INFO]: [Not Secure] <KA1IIIII> husk*
+[12:59:32] [Server thread/INFO]: KA1IIIII lost connection: Disconnected
+[12:59:32] [Server thread/INFO]: [voicechat] Disconnecting client KA1IIIII
+[12:59:32] [Server thread/INFO]: System chat: KA1IIIII left the game
+[12:59:37] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > baby zombie with a sword
+[13:00:05] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > chen u should make a double layer food farm
+[13:00:10] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > i will
+[13:00:10] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > while u r at it
+[13:00:12] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] chen > when i get home
+[13:00:32] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > leave 2 space gap for water
+[13:00:40] [User Authenticator #126/INFO]: UUID of player KA1IIIII is 09dbcc78-feaf-360f-94e0-c71bf40c9e7a
+[13:00:42] [Server thread/INFO]: System chat: KA1IIIII joined the game
+[13:00:42] [Server thread/INFO]: KA1IIIII[/**.**.**.**:20522] logged in with entity id 1106617 at ([minecraft:overworld]-506.9814276653978, 69.0, -88.50674984297893)
+[13:00:46] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > four holes for water
+[13:00:52] [Server thread/INFO]: KA1IIIII issued server command: [redacted]
+[13:01:01] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > carrots and wheat
+[13:01:27] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls (replying to chen) > 9x9 should be good enough right
+[13:02:01] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > and 2,4,2 for water
+[13:02:43] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Aikios balls > manual farming at its finest
+[13:04:40] [Async Chat Thread - #357/INFO]: [Not Secure] <KA1IIIII> BRUH
+[13:04:42] [Async Chat Thread - #357/INFO]: [Not Secure] <KA1IIIII> i left
+[13:04:49] [Async Chat Thread - #357/INFO]: [Not Secure] <KA1IIIII> my freaking
+[13:04:51] [Async Chat Thread - #358/INFO]: [Not Secure] <KA1IIIII> shulker box
+[13:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[13:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[13:19:22] [Server thread/INFO]: Villager Villager['Librarian'/1112652, uuid='2f8ce6e7-f4da-4668-a178-6384b9ff6f58', l='ServerLevel[world]', x=-432.78, y=65.13, z=130.67, cpos=[-28, 8], tl=7796, v=true] died, message: 'Librarian was slain by KA1IIIII'
+[13:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[13:33:22] [NetherNet Built-in Signaling-4-4/INFO]: [Geyser-Spigot] Player connected with username chenstumph (2225)
+[13:33:22] [localSession-7-4/INFO]: [Geyser-Spigot] chenstumph (logged in as: chenstumph) has connected to the Java server
+[13:33:23] [Server thread/INFO]: [floodgate] Floodgate player logged in as .chenstumph joined (UUID: 00000000-0000-0000-0009-01f532ff7162)
+[13:33:23] [Server thread/INFO]: System chat: .chenstumph joined the game
+[13:33:23] [Server thread/INFO]: .chenstumph[/**.**.**.**:0] logged in with entity id 1118044 at ([redacted])
+[13:33:44] [Server thread/INFO]: .chenstumph issued server command: [redacted]
+[13:34:44] [Async Chat Thread - #359/INFO]: [Not Secure] <KA1IIIII> bruh
+[13:34:55] [Geyser Spigot connection thread-6-1/INFO]: [floodgate] Floodgate player logged in as .chenstumph disconnected
+[13:34:55] [NetherNet Built-in Signaling-4-4/INFO]: [Geyser-Spigot] chenstumph has disconnected from the Java server because of §rBedrock client disconnected
+[13:34:55] [Server thread/INFO]: .chenstumph lost connection: Disconnected
+[13:34:55] [Server thread/INFO]: [voicechat] Disconnecting client .chenstumph
+[13:34:55] [Server thread/INFO]: System chat: .chenstumph left the game
+[13:35:14] [Async Chat Thread - #359/INFO]: [Not Secure] <KA1IIIII> bruh
+[13:35:16] [Server thread/INFO]: KA1IIIII lost connection: Disconnected
+[13:35:16] [Server thread/INFO]: [voicechat] Disconnecting client KA1IIIII
+[13:35:16] [Server thread/INFO]: System chat: KA1IIIII left the game
+[13:35:25] [User Authenticator #127/INFO]: UUID of player KA1IIIII is 09dbcc78-feaf-360f-94e0-c71bf40c9e7a
+[13:35:27] [Server thread/INFO]: System chat: KA1IIIII joined the game
+[13:35:27] [Server thread/INFO]: KA1IIIII[/**.**.**.**:55197] logged in with entity id 1119082 at ([redacted])
+[13:35:49] [Server thread/INFO]: KA1IIIII issued server command: [redacted]
+[13:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[13:37:23] [Netty Epoll IO #1/INFO]: Disconnecting KA1IIIII for sending keepalive response (2909546650) out-of-order!
+[13:37:23] [Server thread/INFO]: KA1IIIII lost connection: Timed out
+[13:37:23] [Server thread/INFO]: [voicechat] Disconnecting client KA1IIIII
+[13:37:23] [Server thread/INFO]: System chat: KA1IIIII left the game
+[13:38:15] [User Authenticator #128/INFO]: UUID of player KA1IIIII is 09dbcc78-feaf-360f-94e0-c71bf40c9e7a
+[13:38:16] [Server thread/INFO]: System chat: KA1IIIII joined the game
+[13:38:16] [Server thread/INFO]: KA1IIIII[/**.**.**.**:44715] logged in with entity id 1119713 at ([minecraft:overworld]-42.67049021985494, 63.0, 9846.519509256183)
+[13:38:24] [Server thread/INFO]: KA1IIIII issued server command: [redacted]
+[13:39:40] [Server thread/INFO]: KA1IIIII lost connection: Timed out
+[13:39:40] [Server thread/INFO]: [voicechat] Disconnecting client KA1IIIII
+[13:39:40] [Server thread/INFO]: System chat: KA1IIIII left the game
+[13:46:32] [User Authenticator #129/INFO]: UUID of player KA1IIIII is 09dbcc78-feaf-360f-94e0-c71bf40c9e7a
+[13:46:45] [Server thread/INFO]: System chat: KA1IIIII joined the game
+[13:46:45] [Server thread/INFO]: KA1IIIII[/**.**.**.**:34453] logged in with entity id 1120749 at ([redacted])
+[13:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[13:47:16] [Server thread/INFO]: KA1IIIII issued server command: [redacted]
+[13:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[14:01:02] [Server thread/INFO]: KA1IIIII lost connection: Disconnected
+[14:01:02] [Server thread/INFO]: [voicechat] Disconnecting client KA1IIIII
+[14:01:02] [Server thread/INFO]: System chat: KA1IIIII left the game
+[14:04:21] [User Authenticator #130/INFO]: UUID of player KA1IIIII is 09dbcc78-feaf-360f-94e0-c71bf40c9e7a
+[14:04:22] [Server thread/INFO]: System chat: KA1IIIII joined the game
+[14:04:22] [Server thread/INFO]: KA1IIIII[/**.**.**.**:22045] logged in with entity id 1126523 at ([redacted])
+[14:04:34] [Server thread/INFO]: KA1IIIII issued server command: [redacted]
+[14:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[14:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[14:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[14:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[14:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[14:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[15:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[15:12:04] [Server thread/INFO]: System chat: KA1IIIII was slain by Drowned
+[15:12:13] [User Authenticator #131/INFO]: UUID of player KA1IIIII is 09dbcc78-feaf-360f-94e0-c71bf40c9e7a
+[15:12:13] [Server thread/INFO]: KA1IIIII lost connection: You logged in from another location
+[15:12:13] [Server thread/INFO]: [voicechat] Disconnecting client KA1IIIII
+[15:12:13] [Server thread/INFO]: System chat: KA1IIIII left the game
+[15:12:14] [Server thread/INFO]: System chat: KA1IIIII joined the game
+[15:12:14] [Server thread/INFO]: KA1IIIII[/**.**.**.**:38323] logged in with entity id 1148582 at ([redacted])
+[15:12:28] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Novayygee zoognosis > poor kai
+[15:12:30] [Server thread/INFO]: KA1IIIII issued server command: [redacted]
+[15:12:35] [Async Chat Thread - #361/INFO]: [Not Secure] <KA1IIIII> fuckass wifi
+[15:12:45] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] :rose: > Hell nah lag
+[15:12:50] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Novayygee zoognosis > when :rose: became :wilted_flower:
+[15:14:27] [NetherNet Built-in Signaling-4-1/INFO]: [Geyser-Spigot] Player connected with username AG Predator8430 (2225)
+[15:14:27] [localSession-7-1/INFO]: [Geyser-Spigot] AG Predator8430 (logged in as: AG_Predator8430) has connected to the Java server
+[15:14:28] [Server thread/INFO]: [floodgate] Floodgate player logged in as .AG_Predator8430 joined (UUID: 00000000-0000-0000-0009-01f146a6b2fc)
+[15:14:28] [Server thread/INFO]: System chat: .AG_Predator8430 joined the game
+[15:14:28] [Server thread/INFO]: .AG_Predator8430[/**.**.**.**:0] logged in with entity id 1150284 at ([minecraft:overworld]1111.395, 98.0, -1274.0497)
+[15:14:35] [Async Chat Thread - #363/INFO]: [Not Secure] <KA1IIIII> whatsup
+[15:15:01] [Server thread/INFO]: .AG_Predator8430 issued server command: [redacted]
+[15:15:05] [Async Chat Thread - #364/INFO]: [Not Secure] <.AG_Predator8430> yo
+[15:15:08] [Async Chat Thread - #363/INFO]: [Not Secure] <KA1IIIII> yo
+[15:15:17] [Async Chat Thread - #364/INFO]: [Not Secure] <KA1IIIII> im currently building creeper farm
+[15:15:29] [Async Chat Thread - #363/INFO]: [Not Secure] <.AG_Predator8430> nice
+[15:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[15:18:09] [JDA MainWS-ReadThread/INFO]: [DiscordSRV] Chat: [Discord] Reo > why yall still playing
+[15:18:18] [Async Chat Thread - #365/INFO]: [Not Secure] <KA1IIIII> why not
+[15:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[15:28:01] [Async Chat Thread - #367/INFO]: [Not Secure] <KA1IIIII> bruh forgot i need dispenser
+[15:28:21] [Server thread/WARN]: Horse (vehicle of .AG_Predator8430) moved wrongly! 8.7642822265625
+[15:28:36] [User Authenticator #132/INFO]: UUID of player soge is d692b710-1ec0-3377-9b9f-e8f4ca4de20d
+[15:28:37] [Server thread/INFO]: System chat: soge joined the game
+[15:28:37] [Server thread/INFO]: soge[/**.**.**.**:57484] logged in with entity id 1156619 at ([minecraft:overworld]511.4763762713048, 121.0, -1706.7772844113122)
+[15:28:41] [Async Chat Thread - #367/INFO]: [Not Secure] <KA1IIIII> SOGE!
+[15:28:42] [Server thread/INFO]: soge issued server command: [redacted]
+[15:28:48] [Async Chat Thread - #368/INFO]: [Not Secure] <soge> gosh
+[15:28:51] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> hello
+[15:29:01] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> sup kai
+[15:29:23] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> where r u kai
+[15:29:29] [Async Chat Thread - #367/INFO]: [Not Secure] <KA1IIIII> creeper farm
+[15:29:33] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> huh
+[15:29:38] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> royal's?
+[15:30:05] [Async Chat Thread - #368/INFO]: [Not Secure] <KA1IIIII> mine?
+[15:30:16] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> hmm
+[15:30:26] [Async Chat Thread - #368/INFO]: [Not Secure] <KA1IIIII> i currently need uhh 9 bows
+[15:30:34] [Async Chat Thread - #368/INFO]: [Not Secure] <soge> y 9 bows
+[15:30:39] [Async Chat Thread - #368/INFO]: [Not Secure] <KA1IIIII> dispensers
+[15:30:43] [Async Chat Thread - #368/INFO]: [Not Secure] <soge> also have u found the new spot for ur base
+[15:30:47] [Async Chat Thread - #368/INFO]: [Not Secure] <KA1IIIII> yeah
+[15:30:56] [Async Chat Thread - #368/INFO]: [Not Secure] <soge> bro i have like 10 dispensers here
+[15:30:58] [Async Chat Thread - #368/INFO]: [Not Secure] <soge> u want em?
+[15:31:01] [Async Chat Thread - #368/INFO]: [Not Secure] <KA1IIIII> sure!
+[15:31:08] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> share me new coord
+[15:31:12] [Async Chat Thread - #367/INFO]: [Not Secure] <KA1IIIII> wait
+[15:31:15] [Async Chat Thread - #368/INFO]: [Not Secure] <soge> lowk build my pink base there
+[15:31:16] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> im going there
+[15:31:29] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> this place's a real mess ngl
+[15:31:33] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> lol
+[15:31:49] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> here
+[15:32:12] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> ayye
+[15:32:16] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> nice elytra u got
+[15:32:28] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> looks dope
+[15:32:31] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> yessir
+[15:32:33] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> wyd rn
+[15:32:43] [Async Chat Thread - #367/INFO]: [Not Secure] <KA1IIIII> building the creeper farm
+[15:32:47] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> :o
+[15:32:50] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> at ur new base?
+[15:32:54] [Async Chat Thread - #367/INFO]: [Not Secure] <KA1IIIII> you got the dispensers?
+[15:32:55] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> no
+[15:32:59] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> here
+[15:33:02] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> my base is 10km away from here
+[15:33:09] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> 10k blocks??
+[15:33:12] [Async Chat Thread - #367/INFO]: [Not Secure] <KA1IIIII> yes
+[15:33:16] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> here
+[15:33:17] [Async Chat Thread - #367/INFO]: [Not Secure] <KA1IIIII> nc
+[15:33:43] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> sad to see em go :'p
+[15:33:47] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> lol XD
+[15:33:52] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> i got 4 here
+[15:33:53] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> u?
+[15:33:58] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> got 10
+[15:34:00] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> its enough
+[15:34:02] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> thx
+[15:34:07] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> you got scaffolding?
+[15:34:15] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> o yeah
+[15:34:31] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> just take from bamboos here
+[15:34:41] [Async Chat Thread - #367/INFO]: [Not Secure] <KA1IIIII> how to make one
+[15:34:41] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> damn
+[15:34:43] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> no strings
+[15:34:55] [Async Chat Thread - #367/INFO]: [Not Secure] <KA1IIIII> can i take these one from here
+[15:34:59] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> take whut
+[15:35:03] [Async Chat Thread - #367/INFO]: [Not Secure] <KA1IIIII> scaffolding
+[15:35:09] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> yup
+[15:35:14] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> oh wait follow me
+[15:35:14] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> ok thx!
+[15:35:18] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> oh ok
+[15:35:40] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> some are here
+[15:35:43] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> for no reason
+[15:35:59] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> bye im going to the farm tysm again!
+[15:36:10] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> could u show me ur new base?
+[15:36:21] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> its 1.5k blocks away from here
+[15:36:29] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> damn
+[15:36:34] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> also u can take some scaffholding here
+[15:36:43] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> dont break that tower ig
+[15:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[15:36:49] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> if you wanna go there
+[15:36:53] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> its that way
+[15:36:59] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> lead me the way :[
+[15:37:00] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> :p
+[15:37:03] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> ok
+[15:37:21] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> u have mending?
+[15:37:23] [Async Chat Thread - #367/INFO]: [Not Secure] <KA1IIIII> nah
+[15:37:28] [Async Chat Thread - #367/INFO]: [Not Secure] <KA1IIIII> got avillager tho
+[15:37:36] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> alr
+[15:37:39] [Async Chat Thread - #367/INFO]: [Not Secure] <KA1IIIII> oh wait i accidentally killed t
+[15:37:41] [Async Chat Thread - #367/INFO]: [Not Secure] <KA1IIIII> it*
+[15:37:45] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> damn...
+[15:37:52] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> u still have a lot of villagers no?
+[15:37:54] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> you can go alone or nah?
+[15:37:58] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> i got some villagers
+[15:38:05] [Async Chat Thread - #369/INFO]: [Not Secure] <soge> i dont know the way dude :<<
+[15:38:14] [Async Chat Thread - #369/INFO]: [Not Secure] <KA1IIIII> its jst straight there
+[15:38:20] [Async Chat Thread - #367/INFO]: [Not Secure] <KA1IIIII> wait
+[15:38:48] [Server thread/INFO]: KA1IIIII issued server command: [redacted]
+[15:39:02] [Server thread/INFO]: soge issued server command: [redacted]
+[15:39:07] [Server thread/INFO]: KA1IIIII issued server command:[redacted]
+[15:39:14] [Async Chat Thread - #367/INFO]: [Not Secure] <KA1IIIII> gl
+[15:39:18] [Async Chat Thread - #367/INFO]: [Not Secure] <soge> :o
+[15:39:47] [Server thread/INFO]: soge issued server command: [redacted]
+[15:39:57] [Server thread/INFO]: KA1IIIII issued server command: /msg soge yeah ik XD
+[15:40:17] [Server thread/INFO]: soge issued server command: [redacted]
+[15:42:31] [Server thread/INFO]: soge issued server command: [redacted]
+[15:42:36] [Async Chat Thread - #370/INFO]: [Not Secure] <KA1IIIII> nc
+[15:42:42] [Server thread/INFO]: System chat: soge has completed the challenge [Subspace Bubble]
+[15:42:50] [Async Chat Thread - #370/INFO]: [Not Secure] <soge> damn
+[15:42:54] [Async Chat Thread - #370/INFO]: [Not Secure] <KA1IIIII> lol
+[15:44:11] [Server thread/INFO]: soge lost connection: Disconnected
+[15:44:11] [Server thread/INFO]: [voicechat] Disconnecting client soge
+[15:44:11] [Server thread/INFO]: System chat: soge left the game
+[15:45:20] [Server thread/INFO]: KA1IIIII lost connection: Timed out
+[15:45:20] [Server thread/INFO]: [voicechat] Disconnecting client KA1IIIII
+[15:45:21] [Server thread/INFO]: System chat: KA1IIIII left the game
+[15:46:47] [User Authenticator #133/INFO]: UUID of player KA1IIIII is 09dbcc78-feaf-360f-94e0-c71bf40c9e7a
+[15:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[15:46:54] [Server thread/INFO]: System chat: KA1IIIII joined the game
+[15:46:54] [Server thread/INFO]: KA1IIIII[/**.**.**.**:49513] logged in with entity id 1167893 at ([minecraft:overworld]1922.1508903520862, 72.0, -857.7397470577089)
+[15:47:20] [Server thread/INFO]: KA1IIIII issued server command: [redacted]
+[15:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[16:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[16:08:49] [Async Chat Thread - #372/INFO]: [Not Secure] <KA1IIIII> 5 floors left
+[16:08:52] [Async Chat Thread - #373/INFO]: [Not Secure] <KA1IIIII> oh my god
+[16:08:57] [Async Chat Thread - #373/INFO]: [Not Secure] <KA1IIIII> my back is killing me
+[16:09:32] [Async Chat Thread - #373/INFO]: [Not Secure] <KA1IIIII> ag
+[16:09:34] [Async Chat Thread - #372/INFO]: [Not Secure] <KA1IIIII> can you sleep
+[16:09:35] [Async Chat Thread - #372/INFO]: [Not Secure] <KA1IIIII> ?
+[16:09:38] [Async Chat Thread - #372/INFO]: [Not Secure] <.AG_Predator8430> sure
+[16:09:42] [Async Chat Thread - #372/INFO]: [Not Secure] <KA1IIIII> thx
+[16:09:54] [Async Chat Thread - #373/INFO]: [Not Secure] <KA1IIIII> 9 floors creeper farm
+[16:09:59] [Async Chat Thread - #373/INFO]: [Not Secure] <KA1IIIII> :broken_heart:
+[16:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[16:16:54] [Async Chat Thread - #374/INFO]: [Not Secure] <KA1IIIII> 4 more left
+[16:21:58] [Async Chat Thread - #376/INFO]: [Not Secure] <KA1IIIII> 3 more floors left
+[16:22:58] [Async Chat Thread - #376/INFO]: [Not Secure] <KA1IIIII> time to sleep
+[16:23:05] [Async Chat Thread - #376/INFO]: [Not Secure] <KA1IIIII> gn
+[16:23:06] [Server thread/INFO]: KA1IIIII lost connection: Disconnected
+[16:23:06] [Server thread/INFO]: [voicechat] Disconnecting client KA1IIIII
+[16:23:06] [Server thread/INFO]: System chat: KA1IIIII left the game
+[16:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[16:30:01] [Geyser Spigot connection thread-6-2/INFO]: [floodgate] Floodgate player logged in as .AG_Predator8430 disconnected
+[16:30:01] [NetherNet Built-in Signaling-4-1/INFO]: [Geyser-Spigot] AG Predator8430 has disconnected from the Java server because of §rBedrock client disconnected
+[16:30:01] [Server thread/INFO]: .AG_Predator8430 lost connection: Disconnected
+[16:30:01] [Server thread/INFO]: [voicechat] Disconnecting client .AG_Predator8430
+[16:30:01] [Server thread/INFO]: System chat: .AG_Predator8430 left the game
+[16:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[16:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[16:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[17:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[17:07:04] [pool-20-thread-1/ERROR]: [DiscordSRV] Failed to fetch URL https://api.github.com/repos/DiscordSRV/DiscordSRV/compare/1b6e3bf8ee2f7ddaf3ac71e550a1cac17d238668...da9e027f7acd76e0f91d53a11e5b53832ac36e92?per_page=1: java.net.UnknownHostException: api.github.com
+[17:07:04] [pool-20-thread-1/WARN]: [DiscordSRV] Update check failed: Cannot invoke "github.scarsz.discordsrv.dependencies.google.gson.JsonObject.get(String)" because "minimumComparisonResult" is null
+[17:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[17:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[17:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[17:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[17:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[18:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[18:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[18:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[18:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[18:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[18:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[19:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[19:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[19:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[19:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[19:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[19:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[20:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[20:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[20:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[20:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[20:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[20:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[21:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[21:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[21:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[21:35:13] [User Authenticator #134/INFO]: UUID of player AqibdaGoat is 4e359082-af12-36d2-b7a8-ec6b051af282
+[21:35:14] [Server thread/INFO]: System chat: AqibdaGoat joined the game
+[21:35:14] [Server thread/INFO]: AqibdaGoat[/**.**.**.**:20408] logged in with entity id 1213089 at ([minecraft:overworld]441.5217487077082, 118.0, -1732.3803935679543)
+[21:35:22] [Server thread/INFO]: AqibdaGoat issued server command: [redacted]
+[21:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[21:42:37] [Server thread/INFO]: AqibdaGoat lost connection: Disconnected
+[21:42:37] [Server thread/INFO]: [voicechat] Disconnecting client AqibdaGoat
+[21:42:37] [Server thread/INFO]: System chat: AqibdaGoat left the game
+[21:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[21:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[22:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[22:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[22:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[22:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[22:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[22:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[23:06:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[23:16:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[23:26:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[23:36:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[23:40:09] [NetherNet Built-in Signaling-4-2/INFO]: [Geyser-Spigot] Player connected with username Izumi1862 (2225)
+[23:40:09] [localSession-7-2/INFO]: [Geyser-Spigot] Izumi1862 (logged in as: Izumi1862) has connected to the Java server
+[23:40:10] [Server thread/INFO]: [floodgate] Floodgate player logged in as .Izumi1862 joined (UUID: 00000000-0000-0000-0009-01f26421fcaa)
+[23:40:10] [Server thread/INFO]: System chat: .Izumi1862 joined the game
+[23:40:10] [Server thread/INFO]: .Izumi1862[/**.**.**.**:0] logged in with entity id 1226958 at ([minecraft:overworld]622.7957, -39.0, -2181.8813)
+[23:40:46] [Server thread/INFO]: .Izumi1862 issued server command: [redacted]
+[23:45:36] [Server thread/INFO]: System chat: .Izumi1862 has made the advancement [Stone Age]
+[23:46:18] [Server thread/INFO]: System chat: .Izumi1862 has made the advancement [Getting an Upgrade]
+[23:46:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
+[23:47:08] [Server thread/INFO]: System chat: .Izumi1862 has made the advancement [Sweet Dreams]
+[23:47:23] [Server thread/INFO]: System chat: .Izumi1862 has made the advancement [Monster Hunter]
+[23:56:48] [DiscordSRV - Channel Topic Updater/WARN]: [DiscordSRV] Could not set topic of channel TC:𝒮mp(1574371923784245308) because the bot does not have the "Manage Channels" permission
