@@ -1,0 +1,224 @@
+// Log file: latest.log
+
+[09:23:29] [ServerMain/INFO]: [bootstrap] Running Java 25 (OpenJDK 64-Bit Server VM 25.0.5+8-LTS; Eclipse Adoptium Temurin-25.0.5+8) on Linux 6.8.0-147-generic (amd64)
+[09:23:29] [ServerMain/INFO]: [bootstrap] Loading Paper 26.3-244-main@35a2d15 (2026-11-06T11:34:02Z) for Minecraft 26.3
+[09:23:29] [ServerMain/INFO]: [PluginInitializerManager] Initializing plugins...
+[09:23:30] [ServerMain/INFO]: [PluginInitializerManager] Initialized 5 plugins
+[09:23:30] [ServerMain/INFO]: [PluginInitializerManager] Bukkit plugins (5):
+ - Geyser-Spigot (2.12.1-SNAPSHOT), SimpleLogin (1.16.7), SkinsRestorer (15.12.6), floodgate (2.2.5-SNAPSHOT (b141-81b65cc)), voicechat (2.6.27)
+[09:23:37] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Initialising converters for DataConverter...
+[09:23:37] [ServerMain/INFO]: [com.destroystokyo.paper.profile.PaperServicesDiscoveryService] Environment: Environment[discoveryUrl=https://discovery.minecraftservices.com/minecraft/client, name=PROD]
+[09:23:38] [DataConverter MCTypeRegistry init thread/INFO]: [ca.spottedleaf.dataconverter.minecraft.datatypes.MCTypeRegistry] Finished initialising converters for DataConverter in 1,276.9ms
+[09:23:42] [Worker-Main-1/INFO]: Loaded 1866 advancements
+[09:23:42] [Server thread/INFO]: Starting minecraft server version 26.3
+[09:23:42] [Server thread/INFO]: Loading properties
+[09:23:42] [Server thread/INFO]: This server is running Paper version 26.3-244-main@35a2d15 (2026-11-06T11:34:02Z) (Implementing API version 26.3.build.244-stable)
+[09:23:42] [Server thread/INFO]: [spark] This server bundles the spark profiler. For more information please visit https://docs.papermc.io/paper/profiling
+[09:23:43] [Server thread/INFO]: Server Ping Player Sample Count: 12
+[09:23:43] [Server thread/INFO]: Using 4 threads for Netty based IO
+[09:23:43] [Server thread/INFO]: [MoonriseCommon] Paper is using 1 worker threads, 1 I/O threads
+[09:23:43] [Paper FMA initialiser/INFO]: [ca.spottedleaf.moonrise.common.util.FMA] FMA supported: true for Linux platform with feature flag: flags		: fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush mmx fxsr sse sse2 ht syscall nx mmxext fxsr_opt pdpe1gb rdtscp lm rep_good nopl cpuid extd_apicid tsc_known_freq pni pclmulqdq ssse3 fma cx16 pcid sse4_1 sse4_2 x2apic movbe popcnt tsc_deadline_timer aes xsave avx f16c rdrand hypervisor lahf_lm cmp_legacy svm cr8_legacy abm sse4a misalignsse 3dnowprefetch osvw topoext perfctr_core ssbd ibrs ibpb stibp vmmcall fsgsbase tsc_adjust bmi1 avx2 smep bmi2 erms invpcid rdseed adx smap clflushopt clwb sha_ni xsaveopt xsavec xgetbv1 xsaves user_shstk clzero xsaveerptr wbnoinvd arat npt lbrv nrip_save tsc_scale vmcb_clean flushbyasid pausefilter pfthreshold v_vmsave_vmload vgif umip pku ospke vaes vpclmulqdq rdpid overflow_recov succor fsrm
+[09:23:44] [Server thread/INFO]: Default game type: SURVIVAL
+[09:23:44] [Server thread/INFO]: Generating keypair
+[09:23:44] [Server thread/INFO]: Starting Minecraft server on 0.0.0.0:25722
+[09:23:44] [Server thread/INFO]: Paper: Using libdeflate (Linux x86_64) compression from Velocity.
+[09:23:44] [Server thread/INFO]: Paper: Using OpenSSL 3.x.x (Linux x86_64) cipher from Velocity.
+[09:23:44] [Server thread/INFO]: [floodgate] Loading server plugin floodgate v2.2.5-SNAPSHOT (b141-81b65cc)
+[09:23:45] [Server thread/INFO]: [floodgate] Took 1,121ms to boot Floodgate
+[09:23:45] [Server thread/INFO]: [SkinsRestorer] Loading server plugin SkinsRestorer v15.12.6
+[09:23:45] [Server thread/INFO]: [Geyser-Spigot] Loading server plugin Geyser-Spigot v2.12.1-SNAPSHOT
+[09:23:46] [Server thread/INFO]: [Geyser-Spigot] Loading extensions...
+[09:23:46] [Server thread/INFO]: [Geyser-Spigot] Loaded 0 extension(s)
+[09:23:46] [Server thread/INFO]: [SimpleLogin] Loading server plugin SimpleLogin v1.16.7
+[09:23:46] [Server thread/INFO]: [voicechat] Loading server plugin voicechat v2.6.27
+[09:23:46] [Server thread/INFO]: [SkinsRestorer] Enabling SkinsRestorer v15.12.6
+[09:23:47] [Server thread/INFO]: [SkinsRestorer] Running on Minecraft 26.3.0.
+[09:23:47] [Server thread/INFO]: [SkinsRestorer] Floodgate skin listener registered
+[09:23:47] [Server thread/INFO]: [SkinsRestorer] Using paper join listener!
+[09:23:47] [Server thread/WARN]: **** SERVER IS RUNNING IN OFFLINE/INSECURE MODE!
+[09:23:47] [Server thread/WARN]: The server will make no attempt to authenticate usernames. Beware.
+[09:23:47] [Server thread/WARN]: While this makes the game possible to play without internet access, it also opens up the ability for hackers to connect with any username they choose.
+[09:23:47] [Server thread/WARN]: To change this, set "online-mode" to "true" in the server.properties file.
+[09:23:47] [Server thread/INFO]: Preparing level "world"
+[09:23:48] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[09:23:48] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
+[09:23:48] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |   SkinsRestorer   |
+[09:23:48] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |-------------------|
+[09:23:48] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     |  Standalone Mode  |
+[09:23:48] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     +===================+
+[09:23:48] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[09:23:48] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Version: 15.12.6
+[09:23:48] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     Commit: c8c321f
+[09:23:48] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer]     This is the latest version!
+[09:23:48] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] ----------------------------------------------
+[09:23:48] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Do you have issues? Read our troubleshooting guide: https://skinsrestorer.net/docs/troubleshooting
+[09:23:48] [Folia Async Scheduler Thread #1/INFO]: [SkinsRestorer] Want to support SkinsRestorer or receive priority support? Become a supporter: https://skinsrestorer.net/pricing
+[09:23:48] [Server thread/INFO]: Loading 49 persistent chunks for level 'minecraft:overworld'...
+[09:23:48] [Server thread/INFO]: Preparing spawn area: 16%
+[09:23:50] [Server thread/INFO]: Prepared spawn area in 1469 ms
+[09:23:50] [Server thread/INFO]: Loading 49 persistent chunks for level 'minecraft:the_nether'...
+[09:23:50] [Server thread/INFO]: Preparing spawn area: 16%
+[09:23:50] [Server thread/INFO]: Prepared spawn area in 515 ms
+[09:23:50] [Server thread/INFO]: Loading 0 persistent chunks for level 'minecraft:the_end'...
+[09:23:50] [Server thread/INFO]: Prepared spawn area in 0 ms
+[09:23:50] [Server thread/INFO]: Done preparing level "world" (2.740s)
+[09:23:50] [Server thread/INFO]: [floodgate] Enabling floodgate v2.2.5-SNAPSHOT (b141-81b65cc)
+[09:23:51] [Server thread/INFO]: [Geyser-Spigot] Enabling Geyser-Spigot v2.12.1-SNAPSHOT
+[09:23:52] [Server thread/INFO]: [SimpleLogin] Enabling SimpleLogin v1.16.7
+[09:23:53] [Server thread/WARN]: [SimpleLogin] ProtocolLib not found - /login and /register will be logged to console in plaintext. Install ProtocoLib to hide them.
+[09:23:53] [Server thread/INFO]: [SimpleLogin] SimpleLogin enabled!
+[09:23:53] [Server thread/INFO]: [voicechat] Enabling voicechat v2.6.27
+[09:23:53] [Server thread/INFO]: [voicechat] Initializing compatibility for version 26.3.build.244-stable
+[09:23:53] [Server thread/INFO]: [voicechat] Compatibility version 20
+[09:23:53] [Server thread/INFO]: [voicechat] Successfully initialized commodore command completion
+[09:23:53] [Server thread/INFO]: [spark] Starting background profiler...
+[09:23:53] [ForkJoinPool.commonPool-worker-1/INFO]: [SimpleLogin] Plugin is up to date (1.16.7)
+[09:23:54] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[09:23:54] [Server thread/INFO]: [Geyser-Spigot] 
+[09:23:54] [Server thread/INFO]: [Geyser-Spigot] Loading Geyser version 2.12.1-b1295 (git-master-1955f51)
+[09:23:54] [Server thread/INFO]: [Geyser-Spigot] 
+[09:23:54] [Server thread/INFO]: [Geyser-Spigot] ******************************************
+[09:23:55] [Server thread/INFO]: [Geyser-Spigot] Registered 199 custom block overrides.
+[09:23:55] [Server thread/INFO]: [Geyser-Spigot] Registered 2 custom block item overrides.
+[09:23:55] [Server thread/INFO]: [Geyser-Spigot] Registered 7 custom blocks.
+[09:23:59] [Server thread/INFO]: [Geyser-Spigot] Registered 1 custom items
+[09:23:59] [Server thread/INFO]: [Geyser-Spigot] Port set from system property: 19578
+[09:23:59] [Server thread/INFO]: [Geyser-Spigot] Transport set from system property: nethernet
+[09:23:59] [Server thread/INFO]: [Geyser-Spigot] Signaling mode set from system property: builtin
+[09:23:59] [Server thread/INFO]: [Geyser-Spigot] NetherNet (WebRTC) port set from the Bedrock port system property: 19578
+[09:23:59] [Server thread/INFO]: [Geyser-Spigot] Advertised addresses set from system property: **.**.**.**
+[09:24:00] [Server thread/INFO]: [Geyser-Spigot] Built-in signaling started on http://0:19578
+[09:24:00] [Server thread/INFO]: [Geyser-Spigot] Done (6.111s)! Run /geyser help for help!
+[09:24:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:overworld
+[09:24:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_nether
+[09:24:00] [Server thread/INFO]: Saving chunks for level 'ServerLevel[world]'/minecraft:the_end
+[09:24:00] [Server thread/INFO]: Running delayed init tasks
+[09:24:00] [Server thread/INFO]: Done (32.450s)! For help, type "help"
+[09:24:00] [Server thread/INFO]: [voicechat] Loading plugins
+[09:24:00] [Server thread/INFO]: [voicechat] Loaded 0 plugin(s)
+[09:24:00] [Server thread/INFO]: [voicechat] Initializing plugins
+[09:24:00] [Server thread/INFO]: [voicechat] Initialized 0 plugin(s)
+[09:24:00] [Server thread/WARN]: [voicechat] Running in offline mode - Voice chat encryption is not secure!
+[09:24:00] [VoiceChatServerThread/INFO]: [voicechat] Using server-ip as bind address: 0.0.0.0
+[09:24:00] [VoiceChatServerThread/INFO]: [voicechat] Voice host is '**.**.**.**'
+[09:24:00] [VoiceChatServerThread/INFO]: [voicechat] Voice chat server started at 0.0.0.0:24454
+[09:24:01] [Paper Async Task Handler Thread - 1/INFO]: *** Currently you are 21 builds behind ***
+[09:24:01] [Paper Async Task Handler Thread - 1/INFO]: *** It is highly recommended to download the latest build from https://papermc.io/downloads/paper ***
+[09:49:51] [User Authenticator #0/INFO]: UUID of player soge is d692b710-1ec0-3377-9b9f-e8f4ca4de20d
+[09:49:53] [Server thread/INFO]: System chat: soge joined the game
+[09:49:53] [Server thread/INFO]: soge[/**.**.**.**:37844] logged in with entity id 2798 at ([minecraft:overworld]471.96604729639, 110.23152379758702, -1729.7091170445935)
+[09:50:05] [Server thread/INFO]: soge issued server command: [redacted]
+[09:57:54] [Server thread/INFO]: soge lost connection: Disconnected
+[09:57:54] [Server thread/INFO]: [voicechat] Disconnecting client soge
+[09:57:54] [Server thread/INFO]: System chat: soge left the game
+[09:59:49] [User Authenticator #1/INFO]: UUID of player loisse is 4754e1e2-e1ee-3332-8c68-f7eb87bbd120
+[09:59:50] [Server thread/INFO]: System chat: loisse joined the game
+[09:59:50] [Server thread/INFO]: loisse[/**.**.**.**:46605] logged in with entity id 5054 at ([minecraft:overworld]506.56944403258314, 121.0, -1709.2255226572183)
+[09:59:57] [Server thread/INFO]: loisse issued server command: [redacted]
+[10:06:14] [Server thread/INFO]: loisse lost connection: Disconnected
+[10:06:14] [Server thread/INFO]: [voicechat] Disconnecting client loisse
+[10:06:14] [Server thread/INFO]: System chat: loisse left the game
+[10:06:40] [NetherNet Built-in Signaling-4-2/INFO]: [Geyser-Spigot] Player connected with username chenstumph (2225)
+[10:06:40] [localSession-7-2/INFO]: [Geyser-Spigot] chenstumph (logged in as: chenstumph) has connected to the Java server
+[10:06:42] [Server thread/INFO]: [floodgate] Floodgate player logged in as .chenstumph joined (UUID: 00000000-0000-0000-0009-01f532ff7162)
+[10:06:42] [Server thread/INFO]: System chat: .chenstumph joined the game
+[10:06:42] [Server thread/INFO]: .chenstumph[/**.**.**.**:0] logged in with entity id 6841 at ([minecraft:overworld]508.3354, 124.0, -1685.9583)
+[10:07:00] [Server thread/INFO]: .chenstumph issued server command: [redacted]
+[10:08:08] [NetherNet Built-in Signaling-4-2/INFO]: [Geyser-Spigot] chenstumph has disconnected from the Java server because of §rBedrock client disconnected
+[10:08:08] [Geyser Spigot connection thread-6-3/INFO]: [floodgate] Floodgate player logged in as .chenstumph disconnected
+[10:08:08] [Server thread/INFO]: .chenstumph lost connection: Disconnected
+[10:08:08] [Server thread/INFO]: [voicechat] Disconnecting client .chenstumph
+[10:08:08] [Server thread/INFO]: System chat: .chenstumph left the game
+[10:14:01] [User Authenticator #2/INFO]: UUID of player loisse is 4754e1e2-e1ee-3332-8c68-f7eb87bbd120
+[10:14:02] [Server thread/INFO]: System chat: loisse joined the game
+[10:14:02] [Server thread/INFO]: loisse[/**.**.**.**:46654] logged in with entity id 7917 at ([minecraft:overworld]462.0001014495866, 122.5, -1699.1678169550282)
+[10:14:07] [Server thread/INFO]: loisse issued server command: [redacted]
+[10:21:32] [Server thread/INFO]: loisse lost connection: Disconnected
+[10:21:32] [Server thread/INFO]: [voicechat] Disconnecting client loisse
+[10:21:32] [Server thread/INFO]: System chat: loisse left the game
+[10:56:38] [NetherNet Built-in Signaling-4-3/INFO]: [Geyser-Spigot] Player connected with username chenstumph (2225)
+[10:56:38] [localSession-7-3/INFO]: [Geyser-Spigot] chenstumph (logged in as: chenstumph) has connected to the Java server
+[10:56:39] [Server thread/INFO]: [floodgate] Floodgate player logged in as .chenstumph joined (UUID: 00000000-0000-0000-0009-01f532ff7162)
+[10:56:39] [Server thread/INFO]: System chat: .chenstumph joined the game
+[10:56:39] [Server thread/INFO]: .chenstumph[/**.**.**.**:0] logged in with entity id 13171 at ([minecraft:overworld]435.3655, 91.0, -1789.9982)
+[10:56:48] [Server thread/INFO]: .chenstumph issued server command: [redacted]
+[11:00:04] [NetherNet Built-in Signaling-4-3/INFO]: [Geyser-Spigot] chenstumph has disconnected from the Java server because of §rBedrock client disconnected
+[11:00:04] [Geyser Spigot connection thread-6-4/INFO]: [floodgate] Floodgate player logged in as .chenstumph disconnected
+[11:00:04] [Server thread/INFO]: .chenstumph lost connection: Disconnected
+[11:00:04] [Server thread/INFO]: [voicechat] Disconnecting client .chenstumph
+[11:00:04] [Server thread/INFO]: System chat: .chenstumph left the game
+[11:12:50] [NetherNet Built-in Signaling-4-4/INFO]: [Geyser-Spigot] Player connected with username chenstumph (2225)
+[11:12:50] [localSession-7-4/INFO]: [Geyser-Spigot] chenstumph (logged in as: chenstumph) has connected to the Java server
+[11:12:51] [Server thread/INFO]: [floodgate] Floodgate player logged in as .chenstumph joined (UUID: 00000000-0000-0000-0009-01f532ff7162)
+[11:12:51] [Server thread/INFO]: System chat: .chenstumph joined the game
+[11:12:51] [Server thread/INFO]: .chenstumph[/**.**.**.**:0] logged in with entity id 15859 at ([minecraft:overworld]513.3117, 122.5, -1715.4076)
+[11:13:04] [Server thread/INFO]: .chenstumph issued server command: [redacted]
+[11:14:01] [NetherNet Built-in Signaling-4-4/INFO]: [Geyser-Spigot] chenstumph has disconnected from the Java server because of §rBedrock client disconnected
+[11:14:01] [Geyser Spigot connection thread-6-1/INFO]: [floodgate] Floodgate player logged in as .chenstumph disconnected
+[11:14:01] [Server thread/INFO]: .chenstumph lost connection: Disconnected
+[11:14:01] [Server thread/INFO]: [voicechat] Disconnecting client .chenstumph
+[11:14:01] [Server thread/INFO]: System chat: .chenstumph left the game
+[11:14:10] [NetherNet Built-in Signaling-4-1/INFO]: [Geyser-Spigot] Player connected with username chenstumph (2225)
+[11:14:10] [localSession-7-1/INFO]: [Geyser-Spigot] chenstumph (logged in as: chenstumph) has connected to the Java server
+[11:14:10] [Server thread/INFO]: [floodgate] Floodgate player logged in as .chenstumph joined (UUID: 00000000-0000-0000-0009-01f532ff7162)
+[11:14:10] [Server thread/INFO]: System chat: .chenstumph joined the game
+[11:14:10] [Server thread/INFO]: .chenstumph[/**.**.**.**:0] logged in with entity id 16511 at ([minecraft:overworld]527.9250100119209, 120.0, -1707.699989988079)
+[11:14:28] [Server thread/INFO]: .chenstumph issued server command: [redacted]
+[11:14:46] [NetherNet Built-in Signaling-4-1/INFO]: [Geyser-Spigot] chenstumph has disconnected from the Java server because of §rBedrock client disconnected
+[11:14:46] [Geyser Spigot connection thread-6-2/INFO]: [floodgate] Floodgate player logged in as .chenstumph disconnected
+[11:14:46] [Server thread/INFO]: .chenstumph lost connection: Disconnected
+[11:14:46] [Server thread/INFO]: [voicechat] Disconnecting client .chenstumph
+[11:14:46] [Server thread/INFO]: System chat: .chenstumph left the game
+[11:35:04] [NetherNet Built-in Signaling-4-2/INFO]: [Geyser-Spigot] Player connected with username chenstumph (2225)
+[11:35:04] [localSession-7-2/INFO]: [Geyser-Spigot] chenstumph (logged in as: chenstumph) has connected to the Java server
+[11:35:05] [Server thread/INFO]: [floodgate] Floodgate player logged in as .chenstumph joined (UUID: 00000000-0000-0000-0009-01f532ff7162)
+[11:35:05] [Server thread/INFO]: System chat: .chenstumph joined the game
+[11:35:05] [Server thread/INFO]: .chenstumph[/**.**.**.**:0] logged in with entity id 18879 at ([minecraft:overworld]537.2998, 122.0, -1698.3898)
+[11:35:20] [Server thread/INFO]: .chenstumph issued server command: [redacted]
+[11:40:16] [Server thread/INFO]: System chat: .chenstumph was shot by Pillager
+[11:40:34] [Geyser Spigot connection thread-6-3/INFO]: [floodgate] Floodgate player logged in as .chenstumph disconnected
+[11:40:34] [NetherNet Built-in Signaling-4-2/INFO]: [Geyser-Spigot] chenstumph has disconnected from the Java server because of §rBedrock client disconnected
+[11:40:34] [Server thread/INFO]: .chenstumph lost connection: Disconnected
+[11:40:34] [Server thread/INFO]: [voicechat] Disconnecting client .chenstumph
+[11:40:34] [Server thread/INFO]: System chat: .chenstumph left the game
+[12:01:51] [NetherNet Built-in Signaling-4-3/INFO]: [Geyser-Spigot] Player connected with username chenstumph (2225)
+[12:01:51] [localSession-7-3/INFO]: [Geyser-Spigot] chenstumph (logged in as: chenstumph) has connected to the Java server
+[12:01:51] [Server thread/INFO]: [floodgate] Floodgate player logged in as .chenstumph joined (UUID: 00000000-0000-0000-0009-01f532ff7162)
+[12:01:51] [Server thread/INFO]: System chat: .chenstumph joined the game
+[12:01:51] [Server thread/INFO]: .chenstumph[/**.**.**.**:0] logged in with entity id 22492 at ([minecraft:overworld]531.45807, 119.0, -1720.8484)
+[12:01:59] [Thread-38/ERROR]: [tel.schich.libdatachannel.LibDataChannel] rtc::impl::SctpTransport::processNotification@885: SCTP connection failed
+[12:01:59] [Geyser Spigot connection thread-6-4/INFO]: [floodgate] Floodgate player logged in as .chenstumph disconnected
+[12:01:59] [NetherNet Built-in Signaling-4-3/INFO]: [Geyser-Spigot] chenstumph has disconnected from the Java server because of §rBedrock client disconnected
+[12:01:59] [Server thread/INFO]: .chenstumph lost connection: Disconnected
+[12:01:59] [Server thread/INFO]: [voicechat] Disconnecting client .chenstumph
+[12:01:59] [Server thread/INFO]: System chat: .chenstumph left the game
+[12:03:08] [NetherNet Built-in Signaling-4-4/INFO]: [Geyser-Spigot] Player connected with username chenstumph (2225)
+[12:03:08] [localSession-7-4/INFO]: [Geyser-Spigot] chenstumph (logged in as: chenstumph) has connected to the Java server
+[12:03:09] [Server thread/INFO]: [floodgate] Floodgate player logged in as .chenstumph joined (UUID: 00000000-0000-0000-0009-01f532ff7162)
+[12:03:09] [Server thread/INFO]: System chat: .chenstumph joined the game
+[12:03:09] [Server thread/INFO]: .chenstumph[/**.**.**.**:0] logged in with entity id 22987 at ([minecraft:overworld]531.45807, 119.0, -1720.8484)
+[12:03:23] [Server thread/INFO]: .chenstumph issued server command: [redacted]
+[12:05:00] [NetherNet Built-in Signaling-4-4/INFO]: [Geyser-Spigot] chenstumph has disconnected from the Java server because of §rBedrock client disconnected
+[12:05:00] [Geyser Spigot connection thread-6-1/INFO]: [floodgate] Floodgate player logged in as .chenstumph disconnected
+[12:05:00] [Server thread/INFO]: .chenstumph lost connection: Disconnected
+[12:05:00] [Server thread/INFO]: [voicechat] Disconnecting client .chenstumph
+[12:05:00] [Server thread/INFO]: System chat: .chenstumph left the game
+[12:21:00] [NetherNet Built-in Signaling-4-1/INFO]: [Geyser-Spigot] Player connected with username chenstumph (2225)
+[12:21:00] [localSession-7-1/INFO]: [Geyser-Spigot] chenstumph (logged in as: chenstumph) has connected to the Java server
+[12:21:01] [Server thread/INFO]: [floodgate] Floodgate player logged in as .chenstumph joined (UUID: 00000000-0000-0000-0009-01f532ff7162)
+[12:21:01] [Server thread/INFO]: System chat: .chenstumph joined the game
+[12:21:01] [Server thread/INFO]: .chenstumph[/**.**.**.**:0] logged in with entity id 25245 at ([minecraft:overworld]472.55505, 126.0, -1700.969)
+[12:21:13] [Server thread/INFO]: .chenstumph issued server command: [redacted]
+[12:21:25] [Server thread/INFO]: System chat: .chenstumph fell from a high place
+[12:21:30] [User Authenticator #3/INFO]: UUID of player AqibdaGoat is 4e359082-af12-36d2-b7a8-ec6b051af282
+[12:21:34] [Server thread/INFO]: System chat: AqibdaGoat joined the game
+[12:21:34] [Server thread/INFO]: AqibdaGoat[/**.**.**.**:21494] logged in with entity id 25446 at ([minecraft:overworld]491.26567233267906, 75.0, -2585.6636703984905)
+[12:21:45] [Server thread/INFO]: AqibdaGoat issued server command: [redacted]
+[12:21:57] [Async Chat Thread - #1/INFO]: [Not Secure] <.chenstumph> aqib
+[12:22:40] [Geyser Spigot connection thread-6-2/INFO]: [floodgate] Floodgate player logged in as .chenstumph disconnected
+[12:22:40] [NetherNet Built-in Signaling-4-1/INFO]: [Geyser-Spigot] chenstumph has disconnected from the Java server because of §rBedrock client disconnected
+[12:22:40] [Server thread/INFO]: .chenstumph lost connection: Disconnected
+[12:22:40] [Server thread/INFO]: [voicechat] Disconnecting client .chenstumph
+[12:22:40] [Server thread/INFO]: System chat: .chenstumph left the game
+[12:22:48] [Folia Async Scheduler Thread #2/WARN]: [SkinsRestorer] Failed to get release info from api.github.com. 
+ If this message is repeated a lot, please see https://skinsrestorer.net/firewall
